@@ -6,7 +6,7 @@ data "Icon" "PassiveFeature_MartialArts_DextrousUnarmedAttacks"
 data "Properties" "Highlighted"
 data "BoostContext" "OnStatusApply;OnStatusRemove;OnEquip;OnShortRest;OnCreate;OnLongRest;OnInventoryChanged"
 data "BoostConditions" "IsIntelligenceGreaterThanStrength()"
-data "Boosts" "MonkWeaponAttackOverride();IF(CharacterLevelGreaterThan(6)):UnarmedMagicalProperty();"
+data "Boosts" "MonkWeaponAttackOverride()"
 
 new entry "KHB_strangleMind_Passive"
 type "PassiveData"
@@ -61,7 +61,7 @@ data "Icon" "Spell_IntellectDevourer_DevourIntellect"
 data "Properties" "Highlighted"
 data "BoostContext" "OnEquip;OnCreate"
 data "BoostConditions" "not HasShieldEquipped(context.Source) and not WearingArmor(context.Source)"
-data "Boosts" "ACOverrideFormula(10, true, Dexterity, Intelligence);Resistance(Cold, Resistant);Resistance(Psychic, Resistant);Advantage(Ability, Intelligence)"
+data "Boosts" "ACOverrideFormula(10, true, Dexterity, Intelligence)"
 
 
 new entry "KHB_AphoticEyes_Passive"
@@ -130,4 +130,3 @@ new entry "KHB_Zone_HypothermicHysteria_Unlock"
 type "PassiveData"
 data "Properties" "Hidden"
 data "Boosts" "UnlockSpell(KHB_Zone_HypothermicHysteria)"
- 
