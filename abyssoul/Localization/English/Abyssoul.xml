@@ -1,4 +1,6 @@
-<?xml version="1.0" encoding="utf-8"?><contentList>
+<?xml version="1.0" encoding="utf-8"?>
+<contentList>
+
     <!-- Subclass name and description -->
     <content contentuid="KHB_wayOfTentacle" version="1">Way of the Tentacle</content>
     <content contentuid="KHB_wayOfTentacleDescription" version="1">Steel your soul and venture into its depths.</content>
@@ -7,6 +9,9 @@
     <!-- Shouts -->
     <content contentuid="KHB_grapplingTentaclesDisplayName" version="1">Grappling Tentacles</content>
     <content contentuid="KHB_grapplingTentaclesDescription" version="1">Your tentacled spirit bursts through the ground, covering it in &lt;LSTag Type="Status" Tooltip="DIFFICULT_TERRAIN"&gt;squirming&lt;/LSTag&gt; &lt;LSTag Type="Status" Tooltip="BLACK_TENTACLES"&gt;black tentacles&lt;/LSTag&gt; and dealing [1] to enemies within [3], or half on a save.</content>
+
+    <content contentuid="KHB_waterWorldDisplayName" version="1">Water Womb World</content>
+    <content contentuid="KHB_waterWorldDescription" version="1">The womb that changed you spills out of your body and makes a watery surface in a [1] radius.</content>
 
 
     <!-- Zone Spells -->
@@ -55,10 +60,7 @@
     <content contentuid="KHB_vascularHydrophiliaDescription" version="1">When you start your turn standing in &lt;b&gt;Water&lt;/b&gt; and have less than full hit points, you regain [1]. If your hit points are full, you regain a &lt;LSTag Type="ActionResource" Tooltip="KiPoint"&gt;Ki Point&lt;/LSTag&gt;.</content>
 
 
-
     <!-- Attacks -->
-
-
-
-
+    <content contentuid="KHB_madnessAndMayhemDisplayName" version="1">Madness and Mayhem</content>
+    <content contentuid="KHB_madnessAndMayhemDescription" version="1">smth about Ki carrying your incompatable presence into their brains, causing madness</content>
 </contentList>
